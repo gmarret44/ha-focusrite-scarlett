@@ -1,9 +1,0 @@
-{
-  "config": {
-    "step": {"user": {"title": "Focusrite interface", "data": {"device": "Interface"}}},
-    "abort": {
-      "no_devices_found": "No new Focusrite interface found. Check the USB cable and passthrough.",
-      "already_configured": "Interface already configured."
-    }
-  }
-}
