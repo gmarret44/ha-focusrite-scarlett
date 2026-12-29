@@ -1,6 +1,7 @@
 {
   "domain": "focusrite_scarlett",
   "name": "Focusrite Scarlett (non officiel)",
+  "categories": ["media_entertainment.speakers_audio"],
   "codeowners": ["@gmarret44"],
   "config_flow": true,
   "documentation": "https://github.com/gmarret44/ha-focusrite-scarlett",
